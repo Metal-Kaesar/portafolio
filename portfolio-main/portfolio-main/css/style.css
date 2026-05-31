@@ -1,0 +1,93 @@
+/* Estilos mínimos para personalizar Bootstrap */
+:root{
+  --brand:#1e40af;
+  --nav:#111827;
+  --accent:#3b82f6;
+  --bg-light:#f9fafb;
+  --bg-surface:#f3f4f6;
+  --text:#1f2937;
+  --text-muted:#6b7280;
+  --border:#e5e7eb;
+}
+body{
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: #f9fafb;
+  color: #1f2937;
+}
+
+.text-muted{color: #6b7280!important}
+
+.site-header .topbar{height:10px;background:#374151}
+.site-header .navbar{padding-top:1rem;padding-bottom:1rem;background: #ffffff; border-bottom: 1px solid #e5e7eb;}
+.site-header .navbar-brand{font-weight:800;color:#1e40af}
+.site-header .navbar-dark .nav-link{color:#374151}
+
+.btn-primary{
+  background-color: #1e40af;
+  border-color: transparent;
+}
+.btn-primary:hover,
+.btn-primary:focus{
+  background-color: #1e3a8a;
+}
+.btn-outline-secondary{
+  color: #1f2937;
+  border-color: #d1d5db;
+}
+.btn-outline-secondary:hover,
+.btn-outline-secondary:focus{
+  background-color: #f3f4f6;
+  border-color: #1e40af;
+}
+
+.hero{margin-top:1rem;background:transparent}
+.hero .display-5{font-weight:700;color:#1f2937}
+.hero .lead{color: #6b7280}
+
+.hero-landing{background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); color: white;}
+.hero-landing .container{padding: 7rem 0 5rem;}
+.hero-landing h1{font-size: clamp(2.8rem, 5vw, 4.5rem); font-weight: 800; margin-bottom: 1rem;}
+.hero-subtitle{font-size: 1.12rem; color: rgba(255,255,255,0.9); max-width: 720px; margin: 0 auto;}
+
+.about-section,
+.skills-section{background: white;}
+.about-section{padding-top: 4rem; padding-bottom: 4rem;}
+.about-section h2,
+.skills-section h2{font-weight: 800; margin-bottom: 1.5rem; color: #1e40af;}
+.about-text{color: #374151; line-height: 1.75; max-width: 740px;}
+
+.skills-section{padding-top: 3rem; padding-bottom: 4rem;}
+.skill-box{background: transparent; border-radius: 18px; padding: 1.5rem 1rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem;}
+.skill-icon{font-size: 12rem; line-height: 1; transition: transform 0.3s ease-in-out;}
+.skill-box:hover .skill-icon{transform: scale(1.1);}
+.skill-box h5{margin: 0; font-weight: 700; color: #1f2937;}
+
+@media (min-width: 768px) {
+  .skill-box{padding: 2rem 1.25rem;}
+}
+
+.card{
+  background: #f9fafb;
+  border-color: #e5e7eb;
+  border: 1px solid #e5e7eb;
+}
+.card-body,
+.card-footer{
+  color: #1f2937;
+}
+.card-footer a.btn-outline-primary{
+  color: #1e40af;
+  border-color: #1e40af;
+}
+.card-footer a.btn-outline-primary:hover{
+  background: #eff6ff;
+}
+
+.card-img-top{object-fit:cover;height:160px}
+@media(min-width:768px){
+  .card-img-top{height:200px}
+}
+
+
+footer{background: #ffffff;border-top:1px solid #e5e7eb}
+footer .text-muted{color: #6b7280!important}

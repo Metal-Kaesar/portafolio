@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "description": "Plantilla simple de portafolio usando Bootstrap",
+  "scripts": {
+    "start": "npx http-server ./ -p 8080"
+  },
+  "devDependencies": {},
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
